@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Renuka Smile Care — Multispeciality Dental Hospital in Mudichur. Smile makeovers, implants, whitening & family dentistry.">
+  <title>Renuka Smile Care | Multispeciality Dental Hospital, Mudichur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo-icon.png" type="image/png">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy: #071226;
+      --navy-mid: #0b1e3a;
+      --blue: #2563eb;
+      --blue-light: #3b82f6;
+      --sky: #38bdf8;
+      --cyan: #0891b2;
+      --wa: #25d366;
+      --wa-dark: #128c7e;
+      --white: #ffffff;
+      --off-white: #f8fafd;
+      --text: #0f172a;
+      --sub: #64748b;
+      --divider: rgba(37,99,235,0.1);
+      --r: 24px;
+      --r-lg: 32px;
+      --nav-h: 96px;
+      --shadow-sm: 0 4px 20px rgba(12,21,35,0.06);
+      --shadow-md: 0 16px 48px rgba(12,21,35,0.1);
+      --shadow-lg: 0 32px 80px rgba(12,21,35,0.18);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #fcfdff;
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ─── TYPOGRAPHY ─────────────────────────── */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 14px;
+    }
+    .eyebrow::before {
+      content: '';
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--blue);
+      border-radius: 2px;
+    }
+    .eyebrow--light { color: var(--sky); }
+    .eyebrow--light::before { background: var(--sky); }
+
+    .section-title {
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(1.9rem, 4.2vw, 2.9rem);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+    .section-title em {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 600;
+      background: linear-gradient(125deg, #1e3a8a 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .section-title--light { color: white; }
+    .section-title--light em {
+      background: linear-gradient(125deg, #38bdf8 0%, #a5f3fc 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: var(--sub);
+      max-width: 560px;
+      line-height: 1.75;
+    }
+    .section-desc--light { color: #94a3b8; }
+
+    .section-pad { padding: 92px 0; }
+    @media (max-width: 768px) { .section-pad { padding: 64px 0; } }
+
+    .section-header { margin-bottom: 52px; }
+    .section-header--center { text-align: center; }
+    .section-header--center .section-desc { margin: 0 auto; }
+
+    /* ─── BUTTONS ─────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      height: 52px;
+      padding: 0 32px;
+      border-radius: 100px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.22s cubic-bezier(0.2,0.9,0.4,1.1), box-shadow 0.22s ease;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.97); }
+
+    .btn--wa {
+      background: linear-gradient(135deg, var(--wa), var(--wa-dark));
+      color: white;
+      box-shadow: 0 8px 24px rgba(37,211,102,0.3);
+    }
+    .btn--wa:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(37,211,102,0.45); }
+
+    .btn--glass {
+      background: rgba(255,255,255,0.92);
+      color: var(--text);
+      border: 1.5px solid rgba(37,99,235,0.2);
+      backdrop-filter: blur(8px);
+    }
+    .btn--glass:hover { transform: translateY(-3px); box-shadow: var(--shadow-sm); }
+
+    .btn--dark-glass {
+      background: rgba(255,255,255,0.07);
+      color: white;
+      border: 1.5px solid rgba(255,255,255,0.22);
+      backdrop-filter: blur(8px);
+    }
+    .btn--dark-glass:hover { background: rgba(255,255,255,0.15); transform: translateY(-3px); }
+
+    .btn--primary {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      box-shadow: 0 8px 24px rgba(37,99,235,0.3);
+    }
+    .btn--primary:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(37,99,235,0.45); }
+
+    .btn--sm { height: 42px; padding: 0 22px; font-size: 13px; }
+
+    /* ─── NAVBAR ──────────────────────────────── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--nav-h);
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--divider);
+      z-index: 999;
+      transition: box-shadow 0.3s;
+    }
+    .nav.scrolled { box-shadow: 0 8px 40px rgba(12,21,35,0.08); }
+    .nav__inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .nav__logo img {
+      height: 92px;
+      width: auto;
+      object-fit: contain;
+      transition: transform 0.25s;
+    }
+    .nav__logo img:hover { transform: scale(1.02); }
+
+    .nav__links {
+      display: none;
+      align-items: center;
+      gap: 36px;
+    }
+    @media (min-width: 900px) { .nav__links { display: flex; } }
+    .nav__links a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      position: relative;
+      padding-bottom: 4px;
+      transition: color 0.2s;
+    }
+    .nav__links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0; height: 2px;
+      background: var(--blue);
+      border-radius: 2px;
+      transition: width 0.28s cubic-bezier(0.2,0.9,0.4,1.1);
+    }
+    .nav__links a:hover { color: var(--blue); }
+    .nav__links a:hover::after { width: 100%; }
+
+    .nav__actions { display: flex; align-items: center; gap: 12px; }
+    .nav__book { display: none; }
+    @media (min-width: 900px) { .nav__book { display: inline-flex; } }
+
+    .nav__burger {
+      width: 44px; height: 44px;
+      background: #f0f4f8;
+      border: none;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      cursor: pointer;
+    }
+    @media (min-width: 900px) { .nav__burger { display: none; } }
+    .nav__burger span { width: 18px; height: 2px; background: var(--text); border-radius: 2px; transition: 0.3s; }
+
+    .nav.is-open .nav__burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav.is-open .nav__burger span:nth-child(2) { opacity: 0; }
+    .nav.is-open .nav__burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .nav__drawer {
+      position: fixed;
+      top: var(--nav-h);
+      left: 0; right: 0;
+      background: white;
+      padding: 0 28px 28px;
+      border-bottom: 1px solid var(--divider);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-8px);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s cubic-bezier(0.2,0.9,0.4,1.1);
+    }
+    .nav.is-open .nav__drawer { transform: translateY(0); opacity: 1; visibility: visible; }
+    .nav__menu a {
+      display: block;
+      padding: 15px 0;
+      font-weight: 600;
+      font-size: 16px;
+      border-bottom: 1px solid #f1f5f9;
+      color: var(--text);
+    }
+    .nav__menu a:last-child { border: none; }
+
+    /* ─── HERO ────────────────────────────────── */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: linear-gradient(135deg, #ffffff 0%, #f3f8ff 48%, #edf4ff 100%);
+    }
+
+    .hero__blob {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(80px);
+    }
+    .hero__blob--1 {
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(56,189,248,0.18), transparent 70%);
+      top: -150px; right: -100px;
+    }
+    .hero__blob--2 {
+      width: 450px; height: 450px;
+      background: radial-gradient(circle, rgba(37,99,235,0.13), transparent 70%);
+      bottom: 60px; left: -80px;
+      animation: blobDrift 7s infinite ease-in-out alternate;
+    }
+    @keyframes blobDrift {
+      from { transform: translate(0,0) scale(1); }
+      to   { transform: translate(30px,-20px) scale(1.08); }
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 4;
+      display: grid;
+      grid-template-columns: 1fr 560px;
+      align-items: center;
+      gap: 0;
+      width: 100%;
+      padding-top: var(--nav-h);
+      min-height: 100svh;
+    }
+
+    .hero__copy {
+      padding: 60px 0 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero__tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(37,99,235,0.07);
+      border: 1px solid rgba(37,99,235,0.15);
+      border-radius: 100px;
+      padding: 6px 18px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 28px;
+      width: fit-content;
+    }
+    .hero__tag-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--blue);
+      animation: blink 1.8s infinite;
+    }
+    @keyframes blink {
+      0%,100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+
+    .hero h1 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(2.8rem, 5.5vw, 4.4rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    .hero h1 em {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 600;
+      background: linear-gradient(125deg, #1e3a8a 0%, #2563eb 60%, #0891b2 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero__subtitle {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      opacity: 0.7;
+      margin-bottom: 20px;
+    }
+
+    .hero__sub {
+      font-size: 1.05rem;
+      color: var(--sub);
+      max-width: 450px;
+      line-height: 1.75;
+      margin-bottom: 36px;
+    }
+
+    .hero__actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 44px;
+    }
+
+    .hero__trust {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      margin-bottom: 44px;
+    }
+    .hero__avatars { display: flex; }
+    .hero__avatar {
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      border: 3px solid white;
+      background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-left: -10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .hero__avatar:first-child { margin-left: 0; }
+    .hero__trust-text { margin-left: 14px; }
+    .hero__trust-text strong { display: block; font-size: 14px; font-weight: 700; }
+    .hero__trust-text span { font-size: 12px; color: var(--sub); }
+
+    .hero__stats {
+      display: flex;
+      gap: 0;
+      border-top: 1px solid var(--divider);
+      padding-top: 28px;
+    }
+    .hero__stat {
+      flex: 1;
+      padding-right: 28px;
+      border-right: 1px solid var(--divider);
+    }
+    .hero__stat:last-child { border-right: none; padding-right: 0; padding-left: 28px; }
+    .hero__stat:not(:first-child):not(:last-child) { padding-left: 28px; }
+    .hero__stat-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1;
+    }
+    .hero__stat-lbl {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--sub);
+      margin-top: 4px;
+    }
+
+    .hero__doc-col {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      height: 100%;
+      min-height: calc(100svh - var(--nav-h));
+      overflow: visible;
+    }
+
+    .hero__doc-glow {
+      position: absolute;
+      width: 560px; height: 560px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56,189,248,0.28) 0%, rgba(37,99,235,0.1) 50%, transparent 70%);
+      filter: blur(48px);
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: glowPulse 4s infinite ease-in-out;
+    }
+    @keyframes glowPulse {
+      0%,100% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+      50% { opacity: 1; transform: translateX(-50%) scale(1.06); }
+    }
+
+    .hero__badge {
+      position: absolute;
+      background: white;
+      border-radius: 20px;
+      padding: 14px 18px;
+      box-shadow: 0 16px 48px rgba(12,21,35,0.14);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      animation: floatBadge 3s infinite ease-in-out;
+    }
+    @keyframes floatBadge {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    .hero__badge--rating { top: 12%; left: -40px; z-index: 10; }
+    .hero__badge--patients { bottom: 42%; right: -24px; animation-delay: 1.5s; z-index: 10; }
+    .hero__badge-icon {
+      width: 40px; height: 40px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .hero__badge-icon--gold { background: linear-gradient(135deg, #fef3c7, #fde68a); }
+    .hero__badge-icon--blue { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+    .hero__badge-val { font-weight: 800; font-size: 18px; line-height: 1; }
+    .hero__badge-sub { font-size: 11px; color: var(--sub); font-weight: 500; }
+
+    .hero__doctor {
+      position: relative;
+      z-index: 4;
+      max-width: 100%;
+      height: calc(100svh - var(--nav-h) - 100px);
+      object-fit: contain;
+      object-position: top center;
+      filter: drop-shadow(0 40px 70px rgba(12,21,35,0.2));
+      transform: translateX(20px);
+      margin-bottom: 72px;
+    }
+
+    .hero__platform {
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 380px; height: 190px;
+      background: linear-gradient(180deg, rgba(37,99,235,0.07), rgba(37,99,235,0.02));
+      border-radius: 210px 210px 0 0;
+      border: 1px solid rgba(37,99,235,0.1);
+      border-bottom: none;
+    }
+
+    @media (max-width: 1050px) {
+      .hero__inner {
+        grid-template-columns: 1fr;
+        align-items: center;
+        padding-top: calc(var(--nav-h) + 20px);
+      }
+      .hero__copy { padding: 32px 0 24px; align-items: center; text-align: center; }
+      .hero__sub { margin-left: auto; margin-right: auto; }
+      .hero__actions { justify-content: center; }
+      .hero__trust { justify-content: center; }
+      .hero__stats { justify-content: center; }
+      .hero__doc-col { order: -1; height: 72vw; max-height: 480px; min-height: unset; overflow: visible; }
+      .hero__doctor { height: calc(100% - 56px); transform: none; margin-bottom: 56px; }
+      .hero__badge--rating { left: 8px; top: 6%; z-index: 10; }
+      .hero__badge--patients { right: 8px; bottom: 12%; z-index: 10; }
+    }
+    @media (max-width: 600px) {
+      .hero__badge { padding: 10px 14px; }
+      .hero__badge-val { font-size: 15px; }
+      .hero__badge-icon { width: 34px; height: 34px; border-radius: 10px; }
+      .hero h1 { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+      .hero__stat { padding: 0 14px; }
+      .hero__stat:first-child { padding-left: 0; }
+    }
+
+    /* ─── CLINIC BANNER STRIP ─────────────────── */
+    .clinic-banner {
+      background: linear-gradient(135deg, #071226, #0f2150);
+      padding: 0;
+      overflow: hidden;
+    }
+    .clinic-banner__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 420px;
+    }
+    @media (max-width: 800px) { .clinic-banner__inner { grid-template-columns: 1fr; } }
+    .clinic-banner__img {
+      position: relative;
+      overflow: hidden;
+    }
+    .clinic-banner__img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.85;
+      transition: transform 0.6s ease;
+    }
+    .clinic-banner__img:hover img { transform: scale(1.04); }
+    .clinic-banner__img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent 60%, #071226 100%);
+      pointer-events: none;
+    }
+    .clinic-banner__copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 52px 56px;
+      color: white;
+    }
+    @media (max-width: 800px) { .clinic-banner__copy { padding: 40px 28px; } }
+    .clinic-banner__copy .eyebrow { color: var(--sky); }
+    .clinic-banner__copy .eyebrow::before { background: var(--sky); }
+    .clinic-banner__copy h2 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      color: white;
+    }
+    .clinic-banner__copy h2 em {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 600;
+      background: linear-gradient(125deg, #38bdf8, #a5f3fc);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .clinic-banner__copy p { font-size: 15px; color: #94a3b8; line-height: 1.75; margin-bottom: 28px; max-width: 400px; }
+    .clinic-banner__chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .clinic-banner__chip {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #e2e8f0;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .clinic-banner__chip svg { flex-shrink: 0; }
+
+    /* ─── ABOUT ───────────────────────────────── */
+    .about { background: white; }
+    .about__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    @media (max-width: 860px) { .about__grid { grid-template-columns: 1fr; gap: 40px; } }
+    .about__img-wrap {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .about__img-wrap img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 5/4; }
+    .about__img-badge {
+      position: absolute;
+      bottom: 20px; left: 20px;
+      background: white;
+      border-radius: 14px;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .about__points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .about__pt {
+      background: var(--off-white);
+      border: 1px solid var(--divider);
+      border-radius: 18px;
+      padding: 18px;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .about__pt:hover { transform: translateY(-3px); box-shadow: var(--shadow-sm); }
+    .about__pt-icon { margin-bottom: 10px; }
+    .about__pt strong { display: block; font-size: 14px; margin-bottom: 4px; }
+    .about__pt span { font-size: 12px; color: var(--sub); }
+
+    /* ─── FOUNDER ─────────────────────────────── */
+    .founder { background: var(--off-white); }
+    .founder__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    @media (max-width: 860px) { .founder__grid { grid-template-columns: 1fr; gap: 40px; } }
+    .founder__img-wrap {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .founder__img-wrap img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+    .founder__badge {
+      position: absolute;
+      bottom: 24px; left: 24px;
+      background: white;
+      border-radius: 100px;
+      padding: 8px 20px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ─── TREATMENTS ──────────────────────────── */
+    .treatments { background: white; }
+    .treat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 900px) { .treat-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .treat-grid { grid-template-columns: 1fr; } }
+    .treat-card {
+      background: #ffffff;
+      border-radius: var(--r);
+      overflow: hidden;
+      border: 1px solid rgba(37,99,235,0.08);
+      box-shadow: 0 12px 28px -10px rgba(0,0,0,0.05);
+      transition: transform 0.35s cubic-bezier(0.2,0.9,0.4,1.1), box-shadow 0.35s;
+    }
+    .treat-card:hover { transform: translateY(-8px); box-shadow: 0 30px 48px -16px rgba(0,0,0,0.12), 0 0 0 1px rgba(37,99,235,0.15); }
+    .treat-card__img {
+      aspect-ratio: 16/10;
+      overflow: hidden;
+      background: #e8f0fe;
+    }
+    .treat-card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+    .treat-card:hover .treat-card__img img { transform: scale(1.06); }
+    .treat-card__body { padding: 26px; }
+    .treat-card__icon { margin-bottom: 10px; }
+    .treat-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+    .treat-card p { font-size: 13.5px; color: var(--sub); line-height: 1.65; margin-bottom: 16px; }
+    .treat-card__link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s;
+    }
+    .treat-card__link:hover { gap: 10px; }
+
+    /* ─── WHY US ──────────────────────────────── */
+    .why { background: var(--off-white); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 1000px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .why-grid { grid-template-columns: 1fr; } }
+    .why-card {
+      background: white;
+      border-radius: var(--r);
+      padding: 30px;
+      border: 1px solid rgba(37,99,235,0.08);
+      box-shadow: 0 12px 28px -10px rgba(0,0,0,0.04);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .why-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .why-card__icon {
+      width: 52px; height: 52px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .why-card__tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--blue);
+      background: #eff6ff;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .why-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; }
+    .why-card p { font-size: 13.5px; color: var(--sub); line-height: 1.65; }
+
+    /* ─── TRANSFORMATION ──────────────────────── */
+    .transform-section {
+      background: linear-gradient(148deg, #071226 0%, #0a1a3a 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .transform-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 30%, rgba(56,189,248,0.14), transparent 60%);
+      pointer-events: none;
+    }
+    .transform__frame {
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.45);
+      margin: 32px auto;
+      max-width: 960px;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .transform__frame img { width: 100%; display: block; }
+
+    /* ─── HAPPY PATIENTS SLIDER ───────────────── */
+    .slider-section { background: white; }
+    .slider-wrap { position: relative; margin-top: 44px; }
+    .slider-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      padding: 8px 4px 20px;
+    }
+    .slider-track::-webkit-scrollbar { display: none; }
+    .slide {
+      flex: 0 0 calc(33.33% - 14px);
+      scroll-snap-align: start;
+      min-width: 260px;
+      border-radius: var(--r);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--divider);
+    }
+    .slide figure { aspect-ratio: 3/4; margin: 0; overflow: hidden; }
+    .slide figure img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform 0.4s; }
+    .slide:hover figure img { transform: scale(1.04); }
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: white;
+      border: 1.5px solid var(--divider);
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      font-size: 20px;
+      color: var(--blue);
+      cursor: pointer;
+      z-index: 10;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+    .slider-btn:hover { background: var(--blue); color: white; border-color: var(--blue); transform: translateY(-50%) scale(1.1); }
+    .slider-btn.prev { left: -20px; }
+    .slider-btn.next { right: -20px; }
+    @media (max-width: 768px) {
+      .slider-btn { display: none; }
+      .slide { flex: 0 0 80%; }
+    }
+
+    /* ─── GALLERY ─────────────────────────────── */
+    .gallery-section { background: var(--off-white); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .gallery-grid { grid-template-columns: 1fr 1fr; gap: 10px; } }
+    .gallery-cell {
+      border-radius: var(--r);
+      overflow: hidden;
+      aspect-ratio: 1;
+      box-shadow: var(--shadow-sm);
+    }
+    .gallery-cell img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+    .gallery-cell:hover img { transform: scale(1.06); }
+
+    /* ─── REVIEWS ─────────────────────────────── */
+    .reviews { background: white; }
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 900px) { .review-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .review-grid { grid-template-columns: 1fr; } }
+    .review-card {
+      background: var(--off-white);
+      border: 1px solid rgba(37,99,235,0.08);
+      border-radius: var(--r);
+      padding: 28px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .review-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+    .review-card__stars { color: #f59e0b; font-size: 16px; letter-spacing: 0.1em; margin-bottom: 14px; }
+    .review-card p { font-size: 14.5px; line-height: 1.75; color: #1e293b; margin-bottom: 18px; font-style: italic; }
+    .review-card__name { font-weight: 700; font-size: 13px; }
+
+    /* ─── CTA BANNER ──────────────────────────── */
+    .cta-section {
+      background: linear-gradient(125deg, #071226 0%, #0d1f3c 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 80% 50%, rgba(56,189,248,0.16), transparent 55%),
+        radial-gradient(ellipse at 20% 80%, rgba(37,99,235,0.12), transparent 50%);
+      pointer-events: none;
+    }
+    .cta__inner { position: relative; z-index: 2; text-align: center; }
+    .cta__actions { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 36px; }
+    .cta__actions .btn { height: 58px; padding: 0 40px; font-size: 15px; }
+
+    /* ─── CONTACT ─────────────────────────────── */
+    .contact { background: var(--off-white); }
+    .contact__grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 40px;
+      align-items: start;
+    }
+    @media (max-width: 860px) { .contact__grid { grid-template-columns: 1fr; } }
+    .contact__item {
+      background: white;
+      border: 1px solid var(--divider);
+      border-radius: var(--r);
+      padding: 22px 24px;
+      margin-bottom: 14px;
+      display: block;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .contact__item:hover { transform: translateY(-3px); box-shadow: var(--shadow-sm); }
+    .contact__label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--blue);
+      display: block;
+      margin-bottom: 6px;
+    }
+    .contact__val { font-size: 15px; font-weight: 600; color: var(--text); }
+    .contact__hours {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      border-radius: var(--r);
+      padding: 24px;
+      color: white;
+    }
+    .contact__hours h4 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      opacity: 0.7;
+    }
+    .hours__row {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      font-size: 14px;
+    }
+    .hours__row:last-child { border: none; padding-bottom: 0; }
+    .hours__row strong { font-weight: 600; }
+    .map-wrap {
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      height: 100%;
+      min-height: 320px;
+    }
+    .map-wrap iframe { width: 100%; height: 100%; min-height: 320px; border: none; display: block; }
+
+    /* ─── FOOTER ──────────────────────────────── */
+    .footer {
+      background: linear-gradient(180deg, #06101f 0%, #040c18 100%);
+      color: white;
+      padding: 72px 0 32px;
+    }
+    .footer__top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      margin-bottom: 32px;
+    }
+    @media (max-width: 768px) { .footer__top { grid-template-columns: 1fr; gap: 32px; } }
+    .footer__brand { display: flex; flex-direction: column; }
+    .footer__logo { margin-bottom: 16px; }
+    .footer__logo img { height: 52px; }
+    .footer__tagline { font-size: 14px; color: #64748b; line-height: 1.7; max-width: 280px; }
+    .footer__col h5 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 20px;
+    }
+    .footer__col a {
+      display: block;
+      font-size: 14px;
+      color: #94a3b8;
+      margin-bottom: 12px;
+      transition: color 0.2s, transform 0.2s;
+    }
+    .footer__col a:hover { color: white; transform: translateX(4px); }
+    .footer__bottom {
+      text-align: center;
+      font-size: 12px;
+      color: #334155;
+    }
+
+    /* ─── STICKY BAR & FAB ────────────────────── */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid var(--divider);
+      padding: 12px 16px;
+      display: flex;
+      gap: 10px;
+      z-index: 900;
+    }
+    @media (min-width: 900px) { .sticky-bar { display: none; } }
+    .sticky-bar .btn { flex: 1; height: 48px; }
+
+    .fab {
+      position: fixed;
+      bottom: 80px;
+      right: 18px;
+      width: 56px; height: 56px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, var(--wa), var(--wa-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 28px rgba(37,211,102,0.4);
+      z-index: 901;
+      animation: fabPop 2.2s infinite ease-in-out;
+    }
+    .fab:hover { animation: none; transform: scale(1.1); }
+    @keyframes fabPop {
+      0%,100% { transform: scale(1); box-shadow: 0 8px 28px rgba(37,211,102,0.35); }
+      50% { transform: scale(1.07); box-shadow: 0 14px 36px rgba(37,211,102,0.55); }
+    }
+    @media (min-width: 900px) { .fab { bottom: 24px; } }
+
+    /* ─── REVEAL ANIMATION ────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.72s ease, transform 0.72s cubic-bezier(0.2,0.9,0.4,1.1);
+    }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    .reveal-d1 { transition-delay: 0.1s; }
+    .reveal-d2 { transition-delay: 0.2s; }
+    .reveal-d3 { transition-delay: 0.3s; }
+    .reveal-d4 { transition-delay: 0.4s; }
+
+    /* ─── PARTNER CARDS ─── */
+    @media (max-width: 760px) { .partner-grid { grid-template-columns: 1fr !important; } }
+    .partner-card {
+      background: var(--off-white);
+      border: 1px solid rgba(37,99,235,0.1);
+      border-radius: var(--r-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .partner-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .partner-card__header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .partner-card__icon {
+      width: 56px; height: 56px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .partner-card__name {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .partner-card__powered {
+      font-size: 12px;
+      color: var(--sub);
+      margin-top: 3px;
+      font-weight: 500;
+    }
+    .partner-card__desc {
+      font-size: 14px;
+      color: var(--sub);
+      line-height: 1.72;
+    }
+    .partner-card__list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .partner-card__list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--text);
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .partner-card__list li svg { flex-shrink: 0; margin-top: 2px; }
+    .partner-card__actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .partner-card__contact-note {
+      font-size: 11.5px;
+      color: var(--sub);
+      font-weight: 500;
+      padding-top: 4px;
+      border-top: 1px solid var(--divider);
+    }
+
+    /* ─── HERO NAMEPLATE ─────── */
+    .hero__nameplate {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(37, 99, 235, 0.35);
+      border-radius: 60px;
+      padding: 12px 28px;
+      text-align: center;
+      z-index: 30;
+      white-space: nowrap;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+      pointer-events: none;
+      min-width: 240px;
+    }
+    .hero__nameplate-line1 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.01em;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .hero__nameplate-line2 {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--blue);
+      letter-spacing: 0.1em;
+      margin-top: 4px;
+      text-transform: uppercase;
+    }
+    @media (max-width: 1050px) {
+      .hero__nameplate { bottom: 12px; padding: 8px 20px; min-width: 200px; }
+      .hero__nameplate-line1 { font-size: 0.85rem; }
+      .hero__nameplate-line2 { font-size: 0.6rem; }
+    }
+    @media (max-width: 600px) {
+      .hero__nameplate { bottom: 8px; padding: 6px 16px; min-width: 170px; }
+      .hero__nameplate-line1 { font-size: 0.7rem; }
+      .hero__nameplate-line2 { font-size: 0.55rem; }
+    }
+    .clinic-name-sub {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--blue);
+      opacity: 0.65;
+      margin-top: 2px;
+    }
+    .clinic-name-sub--light {
+      color: var(--sky);
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#home" class="nav__logo">
+      <img src="assets/logo-full.png" alt="Renuka Smile Care" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <img src="assets/logo-icon.png" alt="Renuka Smile Care" style="display:none; height:52px;">
+    </a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#smile">Transformations</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa nav__book btn--sm">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Book Appointment
+      </a>
+      <button class="nav__burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__drawer" id="navDrawer">
+    <nav class="nav__menu">
+      <a href="#about">About</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#smile">Transformations</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="btn btn--wa" style="width:100%;margin-top:16px;">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      Book Appointment
+    </a>
+  </div>
+</header>
+
+
+<section class="hero" id="home">
+  <div class="hero__blob hero__blob--1"></div>
+  <div class="hero__blob hero__blob--2"></div>
+
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <div class="hero__tag">
+        <span class="hero__tag-dot"></span>
+        Mudichur's Premier Dental Clinic
+      </div>
+
+      <h1>Smile With<br><em>Confidence</em><br>Again.</h1>
+      <p class="hero__subtitle">Renuka Smile Care &mdash; Multispeciality Dental Hospital</p>
+
+      <p class="hero__sub">Luxury dental care crafted around comfort, precision, and the confidence you deserve &mdash; every single visit.</p>
+
+      <div class="hero__trust">
+        <div class="hero__avatars">
+          <div class="hero__avatar">R</div>
+          <div class="hero__avatar">A</div>
+          <div class="hero__avatar">S</div>
+          <div class="hero__avatar">K</div>
+        </div>
+        <div class="hero__trust-text">
+          <strong>2000+ Happy Patients</strong>
+          <span>4.9 Stars &middot; Trusted in Mudichur</span>
+        </div>
+      </div>
+
+      <div class="hero__actions">
+        <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Book Appointment
+        </a>
+        <a href="tel:+918610348052" class="btn btn--glass">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01z"/></svg>
+          Call Now
+        </a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="hero__stat-val">2000+</div>
+          <div class="hero__stat-lbl">Patients</div>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-val">4.9<span style="font-size:1.1rem;">★</span></div>
+          <div class="hero__stat-lbl">Rating</div>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-val">12+</div>
+          <div class="hero__stat-lbl">Services</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__doc-col">
+      <div class="hero__doc-glow"></div>
+      <div class="hero__platform"></div>
+
+      <div class="hero__badge hero__badge--rating">
+        <div class="hero__badge-icon hero__badge-icon--gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <div>
+          <div class="hero__badge-val">4.9</div>
+          <div class="hero__badge-sub">Google Rating</div>
+        </div>
+      </div>
+
+      <img
+        src="assets/hero-doctor.png"
+        alt="Dr. Haswant Deva P B — Dental Surgeon at Renuka Smile Care"
+        class="hero__doctor"
+        loading="eager"
+      >
+
+      <div class="hero__badge hero__badge--patients">
+        <div class="hero__badge-icon hero__badge-icon--blue">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#2563eb"><circle cx="12" cy="8" r="3"/><path d="M12 11c-2.67 0-8 1.34-8 4v1h16v-1c0-2.66-5.33-4-8-4z"/></svg>
+        </div>
+        <div>
+          <div class="hero__badge-val">2000+</div>
+          <div class="hero__badge-sub">Happy Smiles</div>
+        </div>
+      </div>
+
+      <div class="hero__nameplate">
+        <div class="hero__nameplate-line1">Dr. Haswant Deva P B</div>
+        <div class="hero__nameplate-line2">Dental Surgeon &middot; Reg. No. 28924</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="clinic-banner">
+  <div class="clinic-banner__inner">
+    <div class="clinic-banner__img">
+      <img src="assets/real/clinic-main-1.jpg" alt="Renuka Smile Care Clinic Interior" loading="lazy">
+    </div>
+    <div class="clinic-banner__copy">
+      <span class="eyebrow eyebrow--light">Our Clinic</span>
+      <h2>A space built for <em>your comfort.</em></h2>
+      <p>Step into a calm, premium environment equipped with the latest dental technology — designed so every visit feels effortless and reassuring.</p>
+      <div class="clinic-banner__chips">
+        <span class="clinic-banner__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Sterile &amp; Safe
+        </span>
+        <span class="clinic-banner__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Modern Equipment
+        </span>
+        <span class="clinic-banner__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Multispeciality Team
+        </span>
+        <span class="clinic-banner__chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Open 6 AM &ndash; 8 PM
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="about section-pad" id="about">
+  <div class="container">
+    <div class="about__grid">
+      <div class="about__img-wrap reveal">
+        <img src="assets/real/doctor-main.jpeg" alt="Dr. Haswant Deva P B at Renuka Smile Care" loading="lazy">
+        <div class="about__img-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#2563eb"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Mudichur's #1 Dental Surgeon
+        </div>
+      </div>
+      <div class="reveal reveal-d1">
+        <span class="eyebrow">About Us</span>
+        <h2 class="section-title">Care that feels<br><em>deeply personal.</em></h2>
+        <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);opacity:0.65;margin-bottom:12px;">Renuka Smile Care — Multispeciality Dental Hospital</p>
+        <p class="section-desc" style="margin-bottom:16px;">A calm, premium clinic where advanced dentistry meets genuine warmth — so every visit feels clear, comfortable, and confident.</p>
+        <p class="section-desc">From your very first consultation to your final follow-up, we're committed to an experience that feels unhurried, honest, and truly patient-first.</p>
+        <div class="about__points">
+          <div class="about__pt">
+            <div class="about__pt-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <strong>Sterile &amp; Safe</strong>
+            <span>Hospital-grade hygiene protocols</span>
+          </div>
+          <div class="about__pt">
+            <div class="about__pt-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <strong>Modern Tech</strong>
+            <span>Precision digital diagnostics</span>
+          </div>
+          <div class="about__pt">
+            <div class="about__pt-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <strong>Expert Team</strong>
+            <span>Multispeciality specialists</span>
+          </div>
+          <div class="about__pt">
+            <div class="about__pt-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <strong>Family Welcome</strong>
+            <span>All ages, all smiles</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="founder section-pad">
+  <div class="container">
+    <div class="founder__grid">
+      <div class="founder__img-wrap reveal">
+        <img src="assets/real/founder-family.jpeg" alt="Founder of Renuka Smile Care" loading="lazy">
+        <div class="founder__badge">Est. in Mudichur &middot; Built on Trust</div>
+      </div>
+      <div class="reveal reveal-d1">
+        <span class="eyebrow">Our Story</span>
+        <h2 class="section-title">Built on trust,<br><em>precision &amp; heart.</em></h2>
+        <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);opacity:0.65;margin-bottom:14px;">Renuka Smile Care — Multispeciality Dental Hospital</p>
+        <p class="section-desc" style="margin-bottom:18px;">Renuka Smile Care was founded with a single vision &mdash; to bring premium, ethical, and comfortable dental care to families across Mudichur.</p>
+        <p class="section-desc" style="margin-bottom:18px;">Combining modern technology with patient-first values, every treatment is designed around confidence, comfort, and long-term trust.</p>
+        <p class="section-desc">We believe a beautiful smile should be accessible to every family &mdash; delivered without compromise on care or quality.</p>
+        <div style="display:inline-flex;align-items:center;gap:14px;margin-top:28px;background:var(--off-white);border:1px solid var(--divider);border-radius:18px;padding:14px 20px;">
+          <div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#dbeafe,#bfdbfe);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <div>
+            <div style="font-size:15px;font-weight:700;color:var(--text);">Dr. Haswant Deva P B</div>
+            <div style="font-size:11px;font-weight:600;color:var(--blue);letter-spacing:0.08em;text-transform:uppercase;margin-top:2px;">Dental Surgeon &middot; Reg. No. 28924</div>
+          </div>
+        </div>
+        <br>
+        <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20know%20more." target="_blank" class="btn btn--primary" style="margin-top:16px;">Talk to us &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="treatments section-pad" id="treatments">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">Treatments</span>
+      <h2 class="section-title">Signature <em>services.</em></h2>
+      <p class="section-desc">Precision treatments delivered with luxury-grade care and clinical excellence.</p>
+    </div>
+    <div class="treat-grid">
+      <div class="treat-card reveal reveal-d1">
+        <div class="treat-card__img"><img src="assets/root-canal.png" alt="Root canal treatment" loading="lazy"></div>
+        <div class="treat-card__body">
+          <div class="treat-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Root Canal</h3>
+          <p>Save your natural tooth with gentle, modern rotary endodontic care &mdash; painless and precise.</p>
+          <a href="https://wa.me/918610348052?text=Root%20Canal%20enquiry" target="_blank" class="treat-card__link">Enquire now &rarr;</a>
+        </div>
+      </div>
+      <div class="treat-card reveal reveal-d2">
+        <div class="treat-card__img"><img src="assets/implant.png" alt="Dental implants" loading="lazy"></div>
+        <div class="treat-card__body">
+          <div class="treat-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </div>
+          <h3>Dental Implants</h3>
+          <p>Permanent replacements that look, feel and function like natural teeth for life.</p>
+          <a href="https://wa.me/918610348052?text=Implants%20enquiry" target="_blank" class="treat-card__link">Enquire now &rarr;</a>
+        </div>
+      </div>
+      <div class="treat-card reveal reveal-d3">
+        <div class="treat-card__img"><img src="assets/whitening.png" alt="Teeth whitening" loading="lazy"></div>
+        <div class="treat-card__body">
+          <div class="treat-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </div>
+          <h3>Teeth Whitening</h3>
+          <p>Professional-grade brightness, safely performed in-clinic with lasting results.</p>
+          <a href="https://wa.me/918610348052?text=Whitening%20enquiry" target="_blank" class="treat-card__link">Enquire now &rarr;</a>
+        </div>
+      </div>
+      <div class="treat-card reveal reveal-d1">
+        <div class="treat-card__img"><img src="assets/smile-makeover.png" alt="Smile makeover" loading="lazy"></div>
+        <div class="treat-card__body">
+          <div class="treat-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <h3>Smile Makeover</h3>
+          <p>Complete smile transformation &mdash; meticulously tailored to your unique facial features.</p>
+          <a href="https://wa.me/918610348052?text=Smile%20Makeover" target="_blank" class="treat-card__link">Enquire now &rarr;</a>
+        </div>
+      </div>
+      <div class="treat-card reveal reveal-d2">
+        <div class="treat-card__img"><img src="assets/aligners.png" alt="Clear aligners" loading="lazy"></div>
+        <div class="treat-card__body">
+          <div class="treat-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+          </div>
+          <h3>Clear Aligners</h3>
+          <p>Straighten discreetly and comfortably &mdash; no metal, no wires, just results.</p>
+          <a href="https://wa.me/918610348052?text=Aligners" target="_blank" class="treat-card__link">Enquire now &rarr;</a>
+        </div>
+      </div>
+      <div class="treat-card reveal reveal-d3">
+        <div class="treat-card__img"><img src="assets/kids-dentistry.png" alt="Kids dentistry" loading="lazy"></div>
+        <div class="treat-card__body">
+          <div class="treat-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <h3>Kids Dentistry</h3>
+          <p>Gentle pediatric care in a calm, friendly environment &mdash; building lifelong trust.</p>
+          <a href="https://wa.me/918610348052?text=Kids%20Dentistry" target="_blank" class="treat-card__link">Enquire now &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="why section-pad">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2 class="section-title">The Renuka <em>difference.</em></h2>
+      <p class="section-desc">Premium care built on comfort, clarity, and unwavering clinical excellence.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal reveal-d1">
+        <div class="why-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <span class="why-card__tag">Comfort</span>
+        <h3>Painless Care</h3>
+        <p>Gentle techniques and modern anaesthesia ensure every visit is calm and stress-free.</p>
+      </div>
+      <div class="why-card reveal reveal-d2">
+        <div class="why-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <span class="why-card__tag">Expertise</span>
+        <h3>Precision Dentistry</h3>
+        <p>Digital diagnostics and seasoned specialists for accurate, long-lasting results.</p>
+      </div>
+      <div class="why-card reveal reveal-d3">
+        <div class="why-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <span class="why-card__tag">Trust</span>
+        <h3>Transparent Care</h3>
+        <p>Clear treatment plans with honest pricing &mdash; no hidden charges, no surprises, ever.</p>
+      </div>
+      <div class="why-card reveal reveal-d4">
+        <div class="why-card__icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        </div>
+        <span class="why-card__tag">Access</span>
+        <h3>Effortless Booking</h3>
+        <p>WhatsApp appointments with flexible slots designed around your schedule.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="transform-section section-pad" id="smile">
+  <div class="container" style="text-align:center; position:relative; z-index:2;">
+    <span class="eyebrow eyebrow--light reveal">Real Transformations</span>
+    <h2 class="section-title section-title--light reveal">Verified <em>results.</em></h2>
+    <p class="section-desc section-desc--light reveal" style="margin:0 auto 0;">Crafted for natural, lasting beauty &mdash; these are real patient results from Renuka Smile Care, Multispeciality Dental Hospital.</p>
+    <div class="transform__frame reveal">
+      <img src="assets/real/transformation.png" alt="Real smile transformation at Renuka Smile Care" loading="lazy">
+    </div>
+    <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20know%20about%20Smile%20Makeover." target="_blank" class="btn btn--wa reveal" style="height:56px; padding:0 40px; font-size:15px;">
+      Discuss Your Transformation
+    </a>
+  </div>
+</section>
+
+
+<section class="slider-section section-pad" id="happy-patients">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">Happy Patients</span>
+      <h2 class="section-title">Real smiles.<br><em>Real results.</em></h2>
+      <p class="section-desc">Every patient at Renuka Smile Care leaves with confidence &mdash; and a smile that lasts.</p>
+    </div>
+    <div class="slider-wrap">
+      <div class="slider-track" id="patientTrack">
+        <div class="slide"><figure><img src="assets/real/happy-patient-2.jpeg" alt="Happy patient" loading="lazy"></figure></div>
+        <div class="slide"><figure><img src="assets/real/happy-patient-3.jpeg" alt="Happy patient" loading="lazy"></figure></div>
+        <div class="slide"><figure><img src="assets/real/happy-patient-4.jpeg" alt="Happy patient" loading="lazy"></figure></div>
+        <div class="slide"><figure><img src="assets/real/happy-patient-1.jpg" alt="Happy patient" loading="lazy"></figure></div>
+      </div>
+      <button class="slider-btn prev" onclick="slideScroll('patientTrack',-1)">&#8249;</button>
+      <button class="slider-btn next" onclick="slideScroll('patientTrack',1)">&#8250;</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="gallery-section section-pad" id="gallery">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">Clinic Life</span>
+      <h2 class="section-title">Inside <em>Renuka.</em></h2>
+      <p class="section-desc">A space designed for comfort, warmth, and modern dentistry.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-cell reveal reveal-d1">
+        <img src="assets/real/clinic-main-1.jpg" alt="Clinic interior" loading="lazy">
+      </div>
+      <div class="gallery-cell reveal reveal-d2">
+        <img src="assets/real/doctor-main.jpeg" alt="Our lead dentist" loading="lazy">
+      </div>
+      <div class="gallery-cell reveal reveal-d3">
+        <img src="assets/real/happy-kid.jpg" alt="Happy child patient" loading="lazy">
+      </div>
+      <div class="gallery-cell reveal reveal-d4">
+        <img src="assets/real/happy-family-gift.webp" alt="Happy family" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="reviews section-pad" id="testimonials">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">Google Reviews</span>
+      <h2 class="section-title">Real patient <em>voices.</em></h2>
+      <p class="section-desc">Don't take our word for it &mdash; here's what our patients say.</p>
+    </div>
+    <div class="review-grid">
+      <div class="review-card reveal reveal-d1">
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Clean clinic, friendly staff, and the doctor explained everything clearly. Extremely comfortable experience throughout."</p>
+        <div class="review-card__name">— Rajarajan N.</div>
+      </div>
+      <div class="review-card reveal reveal-d2">
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"My crown treatment was smooth and completed in 10 days. Now I can smile confidently without any hesitation."</p>
+        <div class="review-card__name">— Arul Prasad</div>
+      </div>
+      <div class="review-card reveal reveal-d3">
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Very reasonable fees and an economical treatment approach. Genuinely felt cared for. My smile is fully back!"</p>
+        <div class="review-card__name">— Dr. A. Arunagirinathan</div>
+      </div>
+      <div class="review-card reveal reveal-d1">
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Best dental clinic in Mudichur, no doubt. Dr. Haswant Deva treats every patient with patience and care."</p>
+        <div class="review-card__name">— Antony Prabu</div>
+      </div>
+      <div class="review-card reveal reveal-d2">
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"A professional doctor who explains the entire treatment clearly and makes every patient feel comfortable."</p>
+        <div class="review-card__name">— Sudharsan Mohan</div>
+      </div>
+      <div class="review-card reveal reveal-d3">
+        <div class="review-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Very caring approach and excellent hospitality throughout my treatment. Highly recommend to everyone."</p>
+        <div class="review-card__name">— Santhosh Kumar</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ CASHLESS INSURANCE & DENTAL PRODUCTS ═══ -->
+<section class="section-pad" id="insurance" style="background:white;">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">More at Renuka</span>
+      <h2 class="section-title">Beyond treatment &mdash; <em>full care.</em></h2>
+      <p class="section-desc">We're more than a dental clinic. Get cashless dental insurance and access quality dental products &mdash; all under one roof.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;" class="partner-grid">
+
+      <!-- Toothlens Card -->
+      <div class="partner-card reveal reveal-d1">
+        <div class="partner-card__header">
+          <div class="partner-card__icon" style="background:transparent;overflow:hidden;width:56px;height:56px;border-radius:16px;">
+            <img src="assets/toothlens-logo.png" alt="Toothlens Logo" style="width:100%;height:100%;object-fit:contain;">
+          </div>
+          <div>
+            <div class="partner-card__name">Cashless Dental Insurance</div>
+            <div class="partner-card__powered">Powered by <strong>Toothlens</strong> &times; Star Health</div>
+          </div>
+        </div>
+        <p class="partner-card__desc">We are a Toothlens network clinic &mdash; India's first cashless dental OPD insurance platform. Your dental treatment here can be fully cashless with zero upfront payment through your insurance plan. Covers 150+ procedures from routine checkups to root canals and implants.</p>
+        <ul class="partner-card__list">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Zero upfront payment &mdash; fully cashless treatment
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Covers consultations, cleanings, fillings, root canals &amp; more
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Plans from just Rs. 165/month &mdash; Day 1 coverage, no waiting period
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            AI-powered claims processing &mdash; fast, paperwork-free
+          </li>
+        </ul>
+        <div class="partner-card__actions">
+          <a href="tel:+917397770131" class="btn btn--primary btn--sm">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01z"/></svg>
+            Call Insurance: +91 73977 70131
+          </a>
+          <a href="https://toothlens.com" target="_blank" rel="noopener" class="btn btn--glass btn--sm">Learn More &rarr;</a>
+        </div>
+        <div class="partner-card__contact-note">Speak to Mrs. Geetha P to purchase your dental insurance plan</div>
+      </div>
+
+      <!-- Dental Products Card -->
+      <div class="partner-card reveal reveal-d2">
+        <div class="partner-card__header">
+          <div class="partner-card__icon" style="background:transparent;overflow:hidden;width:56px;height:56px;border-radius:16px;">
+            <img src="assets/Renuka-dental.png" alt="Renuka Dental Logo" style="width:100%;height:100%;object-fit:contain;">
+          </div>
+          <div>
+            <div class="partner-card__name">Dental Products &amp; Pharmacy</div>
+            <div class="partner-card__powered">Wide range of professional dental care</div>
+          </div>
+        </div>
+        <p class="partner-card__desc">Our clinic stocks a wide range of professional dental products and a dedicated dental pharmacy &mdash; so you can continue your care at home with clinician-recommended products. From prescription medicines to specialised oral care, we've got you covered.</p>
+        <ul class="partner-card__list">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Prescription &amp; OTC dental medicines available
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Specialised toothpastes, mouthwashes &amp; gum care products
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Orthodontic accessories for aligner &amp; brace patients
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Doctor-recommended brands &mdash; available at the clinic
+          </li>
+        </ul>
+        <div class="partner-card__actions">
+          <a href="https://wa.me/918610348052?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20dental%20products%20available%20at%20your%20clinic." target="_blank" class="btn btn--wa btn--sm">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Enquire Now
+          </a>
+          <a href="tel:+918610348052" class="btn btn--glass btn--sm">Call Clinic &rarr;</a>
+        </div>
+        <div class="partner-card__contact-note">Available at the clinic &mdash; Open daily 6 AM to 8 PM</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="cta-section section-pad" id="book">
+  <div class="container cta__inner">
+    <span class="eyebrow eyebrow--light reveal">Book Today</span>
+    <h2 class="section-title section-title--light reveal" style="font-size: clamp(2.2rem, 5vw, 3.5rem);">Your smile<br><em>awaits you.</em></h2>
+    <p class="section-desc section-desc--light reveal" style="margin:0 auto;">One message on WhatsApp. Under a minute to book. Your best smile at Renuka Smile Care, Multispeciality Dental Hospital starts today.</p>
+    <div class="cta__actions reveal">
+      <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="btn btn--wa">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Book Appointment
+      </a>
+      <a href="tel:+918610348052" class="btn btn--dark-glass">
+        +91 86103 48052
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="contact section-pad" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Find Us</span>
+      <h2 class="section-title">Visit us in <em>Mudichur.</em></h2>
+      <p class="section-desc">Renuka Smile Care &mdash; Multispeciality Dental Hospital, serving Mudichur and surrounding areas.</p>
+    </div>
+    <div class="contact__grid">
+      <div>
+        <a href="https://maps.google.com/?q=Plot+No+12+E+B+Colony+Mudichur+Main+Road+Mudichur" target="_blank" class="contact__item reveal">
+          <span class="contact__label">Address</span>
+          <span class="contact__val">Plot No. 12, E B Colony, Mudichur Main Road, Mudichur</span>
+        </a>
+        <a href="tel:+918610348052" class="contact__item reveal reveal-d1">
+          <span class="contact__label">Phone</span>
+          <span class="contact__val">+91 86103 48052</span>
+        </a>
+        <div class="contact__hours reveal reveal-d2">
+          <h4>Clinic Hours</h4>
+          <div class="hours__row"><strong>Monday &ndash; Saturday</strong><span>6:00 AM &ndash; 8:00 PM</span></div>
+          <div class="hours__row"><strong>Sunday</strong><span>6:00 AM &ndash; 8:00 PM</span></div>
+        </div>
+      </div>
+      <div class="map-wrap reveal reveal-d1">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.5012!2d80.0655365!3d12.9083272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52f575e0f7be15%3A0xb798278319df58ca!2sRenuka%20Smile%20Care%20Multispeciality%20Dental%20Hospital!5e0!3m2!1sen!2sin!4v1716400000000!5m2!1sen!2sin"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Renuka Smile Care location"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="assets/logo-icon.png" alt="Renuka Smile Care" style="height:56px;" onerror="this.style.display='none'">
+        </div>
+        <div style="margin-top:10px;">
+          <div style="font-weight:700;font-size:16px;color:white;">Renuka Smile Care</div>
+          <div style="font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#64748b;margin-top:2px;">Multispeciality Dental Hospital</div>
+        </div>
+        <p class="footer__tagline" style="margin-top:14px;">Luxury dental care in Mudichur &mdash; delivered with comfort, precision, and smiles that last a lifetime.</p>
+        <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="btn btn--wa btn--sm" style="margin-top:24px; width:fit-content;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Book Appointment
+        </a>
+      </div>
+      <div class="footer__col">
+        <h5>Navigation</h5>
+        <a href="#about">About</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#smile">Transformations</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h5>Contact</h5>
+        <a href="tel:+918610348052">+91 86103 48052</a>
+        <a href="https://maps.google.com/?q=Mudichur" target="_blank">Mudichur, Chennai</a>
+        <a href="https://wa.me/918610348052" target="_blank">WhatsApp Us</a>
+        <div style="margin-top:6px;font-size:13px;color:#475569;">Mon&ndash;Sun: 6 AM &ndash; 8 PM</div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      &copy; 2025 Renuka Smile Care &middot; Multispeciality Dental Hospital &middot; Plot No. 12, E B Colony, Mudichur Main Road, Mudichur &middot; All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+<div class="sticky-bar">
+  <a href="tel:+918610348052" class="btn btn--glass">
+    <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.25 1.01z"/></svg>
+    Call
+  </a>
+  <a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="btn btn--wa">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    Book Appointment
+  </a>
+</div>
+
+
+<a href="https://wa.me/918610348052?text=Hello%20Renuka%20Smile%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="fab" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  const burger = document.getElementById('navBurger');
+  burger.addEventListener('click', () => nav.classList.toggle('is-open'));
+
+  document.querySelectorAll('.nav__menu a').forEach(link => {
+    link.addEventListener('click', () => nav.classList.remove('is-open'));
+  });
+
+  function slideScroll(trackId, dir) {
+    const track = document.getElementById(trackId);
+    if (!track) return;
+    const slideW = track.querySelector('.slide').offsetWidth + 20;
+    track.scrollBy({ left: dir * slideW, behavior: 'smooth' });
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
